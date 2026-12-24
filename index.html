@@ -7,7 +7,7 @@
   <meta name="description" content="বাংলার ইতিহাসের ইন্টারঅ্যাক্টিভ স্টাডি গাইড: সময়রেখা, পটভূমি, কুইজ, ফ্ল্যাশকার্ড ও দ্রুত আর্কাইভ।" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;600;700&family=Noto+Serif+Bengali:wght@400;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     /* =========================================================
        1. Design tokens — kept from the Renaissance Edition template
@@ -24,20 +24,18 @@
       unicode-range: U+09E6-09EF;
     }
     :root {
-      /* Palette (Color Hunt): #FFF5E4 · #FFE3E1 · #FFD1D1 · #FF9494.
-         All four are light pastels, so --deep / --ink are deepened derivatives
-         of the darkest shade (#FF9494) to keep text contrast AA-readable:
-         bone-on-deep = 5.0:1, ink-on-rose = 6.5:1, ink-on-bone = 12.8:1. */
-      --bone: #FFF5E4;
-      --blush: #FFE3E1;
-      --pink: #FFD1D1;
-      --rose: #FF9494;
-      --deep: #BE3A47;
-      --ink: #4A1F28;
+      /* Palette (Color Hunt): #E4EEEA, #A9CDB8, #3E8E7E, #123B36.
+         --deep is a slightly darker #3E8E7E so small light text stays readable. */
+      --bone: #E4EEEA;
+      --blush: #D5E6DE;
+      --pink: #C6DDD1;
+      --rose: #A9CDB8;
+      --deep: #337567;
+      --ink: #123B36;
       --pad: clamp(20px, 2.4vw, 40px);
-      --font-display: "Instrument Serif", "Noto Serif Bengali", "Times New Roman", serif;
-      --font-bn-display: "Noto Serif Bengali", "Instrument Serif", "Times New Roman", serif;
-      --font-body: "Manrope", "Hind Siliguri", "Noto Sans Bengali", system-ui, sans-serif;
+      --font-display: "Noto Serif Bengali", serif;
+      --font-bn-display: "Noto Serif Bengali", serif;
+      --font-body: "Noto Serif Bengali", serif;
       --ease: cubic-bezier(.16, .8, .2, 1);
     }
 
@@ -289,7 +287,7 @@
     .hero-sub {
       margin-top: 14px;
       font-family: var(--font-display);
-      font-style: italic;
+      font-style: normal;
       font-size: clamp(22px, 2.6vw, 38px);
       line-height: 1.2;
       opacity: .95;
@@ -335,7 +333,7 @@
       line-height: 1.14;
       letter-spacing: -.015em;
     }
-    .section-title em { font-family: var(--font-display); font-style: italic; }
+    .section-title em { font-family: var(--font-display); font-style: normal; }
     .section-lede {
       margin-top: 20px;
       max-width: 58ch;
@@ -434,7 +432,7 @@
       position: relative;
       height: 2px;
       margin: 28px 0 22px;
-      background: rgba(74, 31, 40, .25);
+      background: rgba(18, 59, 54, .25);
     }
     .tl-progress > span {
       position: absolute;
@@ -454,9 +452,9 @@
     .tl-list { list-style: none; position: relative; }
     .tl-item {
       position: relative;
-      border-top: 1px solid rgba(74, 31, 40, .3);
+      border-top: 1px solid rgba(18, 59, 54, .3);
     }
-    .tl-item:last-child { border-bottom: 1px solid rgba(74, 31, 40, .3); }
+    .tl-item:last-child { border-bottom: 1px solid rgba(18, 59, 54, .3); }
     .tl-item::before {
       content: "";
       position: absolute;
@@ -545,7 +543,7 @@
       transition: background-color .25s ease, color .25s ease;
     }
     .bg-tab span { font-family: var(--font-body); font-size: 12px; font-weight: 700; opacity: .75; }
-    .bg-tab:hover { background: rgba(74, 31, 40, .08); }
+    .bg-tab:hover { background: rgba(18, 59, 54, .08); }
     .bg-tab[aria-selected="true"] { background: var(--ink); color: var(--bone); }
 
     .bg-panel { margin-top: 28px; }
@@ -560,8 +558,8 @@
     }
     .bg-actions { display: flex; gap: 18px; }
 
-    .acc-stack { border-bottom: 1px solid rgba(74, 31, 40, .25); }
-    .acc { border-top: 1px solid rgba(74, 31, 40, .25); }
+    .acc-stack { border-bottom: 1px solid rgba(18, 59, 54, .25); }
+    .acc { border-top: 1px solid rgba(18, 59, 54, .25); }
     .acc-btn {
       width: 100%;
       display: flex;
@@ -619,7 +617,7 @@
       grid-template-columns: 40px minmax(0, 1fr);
       gap: 10px;
       padding: 12px 0;
-      border-top: 1px dashed rgba(74, 31, 40, .2);
+      border-top: 1px dashed rgba(18, 59, 54, .2);
       font-size: 16px;
       line-height: 1.65;
     }
@@ -644,12 +642,12 @@
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       margin-top: 36px;
-      border-top: 1px solid rgba(255, 245, 228, .4);
+      border-top: 1px solid rgba(228, 238, 234, .4);
     }
     .score-cell {
       padding: 18px 14px 0 0;
     }
-    .score-cell + .score-cell { padding-left: 14px; border-left: 1px solid rgba(255, 245, 228, .3); }
+    .score-cell + .score-cell { padding-left: 14px; border-left: 1px solid rgba(228, 238, 234, .3); }
     .score-val {
       font-family: var(--font-bn-display);
       font-size: clamp(38px, 4.4vw, 62px);
@@ -679,7 +677,7 @@
     .q-bar {
       height: 3px;
       margin: 16px 0 28px;
-      background: rgba(74, 31, 40, .15);
+      background: rgba(18, 59, 54, .15);
       overflow: hidden;
     }
     .q-bar > span {
@@ -701,7 +699,7 @@
       gap: 14px;
       width: 100%;
       text-align: left;
-      border: 1px solid rgba(74, 31, 40, .85);
+      border: 1px solid rgba(18, 59, 54, .85);
       border-radius: 14px;
       padding: 14px 16px;
       font-size: 16px;
@@ -727,7 +725,7 @@
     .feedback {
       margin-top: 24px;
       padding-top: 18px;
-      border-top: 1px solid rgba(74, 31, 40, .2);
+      border-top: 1px solid rgba(18, 59, 54, .2);
       min-height: 84px;
       font-size: 16px;
       line-height: 1.6;
@@ -765,7 +763,7 @@
     }
     .fc-progress { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
     .fc-progress strong { font-family: var(--font-bn-display); font-weight: 400; font-size: 36px; line-height: 1; }
-    .fc-bar { width: 180px; height: 2px; background: rgba(74, 31, 40, .28); position: relative; }
+    .fc-bar { width: 180px; height: 2px; background: rgba(18, 59, 54, .28); position: relative; }
     .fc-bar > span { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: var(--deep); transition: width .6s var(--ease); }
     .fc-filters { display: flex; flex-wrap: wrap; gap: 8px; }
 
@@ -830,7 +828,7 @@
       place-items: center;
       text-align: center;
       height: clamp(320px, 46vh, 430px);
-      border: 1px solid rgba(255, 245, 228, .5);
+      border: 1px solid rgba(228, 238, 234, .5);
       border-radius: 22px;
       padding: 32px;
     }
@@ -859,7 +857,7 @@
       padding: 12px 0;
       outline: none;
     }
-    .search-input::placeholder { color: rgba(74, 31, 40, .42); }
+    .search-input::placeholder { color: rgba(18, 59, 54, .42); }
     .search-input::-webkit-search-cancel-button { display: none; }
     .search-clear {
       flex: 0 0 auto;
@@ -883,7 +881,7 @@
       gap: 10px;
       width: 100%;
       text-align: left;
-      border-top: 1px solid rgba(74, 31, 40, .3);
+      border-top: 1px solid rgba(18, 59, 54, .3);
       padding: 24px 0;
       transition: background-color .3s ease, color .3s ease, padding .3s var(--ease);
     }
@@ -901,7 +899,7 @@
     .hit-snippet { font-size: 15px; line-height: 1.65; opacity: .9; }
     .hit mark { background: var(--deep); color: var(--bone); padding: 0 3px; border-radius: 2px; }
     .arch-more { margin-top: 30px; }
-    .arch-empty { font-family: var(--font-bn-display); font-size: 22px; padding: 30px 0; border-top: 1px solid rgba(74,31,40,.3); }
+    .arch-empty { font-family: var(--font-bn-display); font-size: 22px; padding: 30px 0; border-top: 1px solid rgba(18, 59, 54,.3); }
 
     /* =========================================================
        10. Modal — full study detail
@@ -921,9 +919,9 @@
       overflow: hidden;
       box-shadow: 0 30px 80px rgba(0, 0, 0, .45);
     }
-    .modal::backdrop { background: rgba(74, 31, 40, .74); backdrop-filter: blur(4px); }
+    .modal::backdrop { background: rgba(18, 59, 54, .74); backdrop-filter: blur(4px); }
     /* Fallback (showModal blocked): huge shadow dims the rest of the page */
-    .modal.is-fallback { box-shadow: 0 0 0 100vmax rgba(74, 31, 40, .74), 0 30px 80px rgba(0, 0, 0, .45); }
+    .modal.is-fallback { box-shadow: 0 0 0 100vmax rgba(18, 59, 54, .74), 0 30px 80px rgba(0, 0, 0, .45); }
     .modal[open] { animation: modalIn .5s var(--ease); }
     @keyframes modalIn {
       from { opacity: 0; transform: translateY(24px); }
@@ -959,7 +957,7 @@
       grid-template-columns: 52px minmax(0, 1fr);
       gap: 12px;
       padding: 16px 0;
-      border-top: 1px solid rgba(74, 31, 40, .2);
+      border-top: 1px solid rgba(18, 59, 54, .2);
       font-size: 16px;
       line-height: 1.7;
     }
@@ -975,7 +973,7 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      border: 1px solid rgba(74, 31, 40, .6);
+      border: 1px solid rgba(18, 59, 54, .6);
       border-radius: 12px;
       padding: 12px 14px;
       font-size: 16px;
@@ -1094,6 +1092,29 @@
       .hero-art path { stroke-dashoffset: 0 !important; }
       .hero-art circle { opacity: .55 !important; }
     }
+  
+    /* Hero: history animation */
+    .era-show { position: absolute; z-index: 3; right: calc(var(--pad) + 70px); top: 100px; width: min(30vw, 400px, 52svh); text-align: center; }
+    .era-show svg { width: 100%; overflow: hidden; }
+    .era-show path { fill: none; stroke: var(--bone); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .era-g { opacity: 0; transition: opacity .5s; }
+    .era-g path { stroke-dasharray: 1 1; stroke-dashoffset: 1; }
+    .era-g.on { opacity: 1; }
+    .era-g.on path { animation: eraDraw 1.6s var(--ease) forwards; }
+    .era-g.on path:nth-child(even) { animation-delay: .3s; }
+    @keyframes eraDraw { to { stroke-dashoffset: 0; } }
+    .river { opacity: .6; animation: riverFlow 4s linear infinite; }
+    @keyframes riverFlow { to { transform: translateX(-80px); } }
+    .era-cap { display: flex; justify-content: center; align-items: baseline; gap: 12px; margin: 4px 0 0; }
+    .era-cap strong { font-size: 20px; }
+    .era-cap span { font-size: 14px; }
+    .era-dots { display: flex; justify-content: center; }
+    .era-dots button { width: 24px; height: 24px; display: grid; place-items: center; }
+    .era-dots button::before { content: ""; width: 8px; height: 8px; border: 1px solid var(--bone); border-radius: 50%; }
+    .era-dots button[aria-pressed="true"]::before { background: var(--bone); }
+    @media (max-width: 800px) { .era-show { right: 50%; transform: translateX(50%); top: 215px; width: min(56vw, 26svh); } }
+    @media (max-width: 800px) and (max-height: 760px), (max-height: 600px) { .era-show { display: none; } }
+    @media (prefers-reduced-motion: reduce) { .river, .era-g.on path { animation: none; } .era-g.on path { stroke-dashoffset: 0; } }
   </style>
 </head>
 <body>
@@ -1140,6 +1161,13 @@
         <span>স্ক্রল</span>
         <span class="hero-cue__line" aria-hidden="true"></span>
       </a>
+      <div class="era-show" id="era-show">
+        <svg viewBox="0 0 320 210" aria-hidden="true"><g class="era-g on"><path pathLength="1" d="M50 125 Q160 175 270 125 L245 150 Q160 170 75 150 Z"/><path pathLength="1" d="M160 140 V35"/><path pathLength="1" d="M164 40 Q225 70 215 118 L164 118 Z"/><path pathLength="1" d="M156 55 Q115 80 112 118 L156 118 Z"/><path pathLength="1" d="M75 130 L40 165"/></g><g class="era-g"><path pathLength="1" d="M40 160 H280"/><path pathLength="1" d="M60 160 V135 H260 V160"/><path pathLength="1" d="M85 135 V110 H235 V135"/><path pathLength="1" d="M110 110 V85 H210 V110"/><path pathLength="1" d="M130 85 Q160 25 190 85"/><path pathLength="1" d="M160 55 V25"/><path pathLength="1" d="M150 160 V143 Q160 132 170 143 V160"/></g><g class="era-g"><path pathLength="1" d="M40 160 H280"/><path pathLength="1" d="M55 160 V90 H265 V160"/><path pathLength="1" d="M65 90 Q95 45 125 90"/><path pathLength="1" d="M125 90 Q160 30 195 90"/><path pathLength="1" d="M195 90 Q225 45 255 90"/><path pathLength="1" d="M85 160 V125 Q100 103 115 125 V160"/><path pathLength="1" d="M145 160 V118 Q160 96 175 118 V160"/><path pathLength="1" d="M205 160 V125 Q220 103 235 125 V160"/></g><g class="era-g"><path pathLength="1" d="M30 160 H290"/><path pathLength="1" d="M55 160 V60 M80 160 V60 M50 60 Q67 30 85 60 Z"/><path pathLength="1" d="M240 160 V60 M265 160 V60 M235 60 Q252 30 270 60 Z"/><path pathLength="1" d="M80 80 H240"/><path pathLength="1" d="M125 160 V125 Q130 105 160 92 Q190 105 195 125 V160"/><path pathLength="1" d="M130 80 Q160 25 190 80"/><path pathLength="1" d="M160 45 V28"/></g><g class="era-g"><path pathLength="1" d="M75 105 L225 68 L233 90 L85 130 Z"/><path pathLength="1" d="M115 112 a26 26 0 1 0 .1 0"/><path pathLength="1" d="M115 112 V164 M89 138 H141"/><path pathLength="1" d="M135 130 L255 164"/><path pathLength="1" d="M40 164 H280"/><path pathLength="1" d="M243 62 L266 48 M248 78 L280 74 M232 50 L240 28"/></g><g class="era-g"><path pathLength="1" d="M30 160 H135 M185 160 H290"/><path pathLength="1" d="M80 160 V50 M80 55 H130 L118 72 L130 90 H80"/><path pathLength="1" d="M240 160 V50 M240 55 H190 L202 72 L190 90 H240"/><path pathLength="1" d="M162 25 L150 60 L170 95 L148 130 L162 170"/></g>
+          <g class="river"><path d="M-40 183 q20 -9 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/><path d="M-40 199 q20 -9 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/></g>
+        </svg>
+        <p class="era-cap"><strong id="era-n">গঙ্গারিডাই</strong><span id="era-y">খ্রি.পূ. ৪র্থ শতক</span></p>
+        <div class="era-dots"><button type="button" aria-label="গঙ্গারিডাই" aria-pressed="true" data-n="গঙ্গারিডাই" data-y="খ্রি.পূ. ৪র্থ শতক"></button><button type="button" aria-label="পাল যুগ" aria-pressed="false" data-n="পাল যুগ" data-y="৭৫০ খ্রি. থেকে"></button><button type="button" aria-label="স্বাধীন সুলতানি" aria-pressed="false" data-n="স্বাধীন সুলতানি" data-y="১৩৩৮ খ্রি. থেকে"></button><button type="button" aria-label="মুঘল আমল" aria-pressed="false" data-n="মুঘল আমল" data-y="১৫৭৬ খ্রি. থেকে"></button><button type="button" aria-label="পলাশীর যুদ্ধ" aria-pressed="false" data-n="পলাশীর যুদ্ধ" data-y="১৭৫৭"></button><button type="button" aria-label="দেশভাগ" aria-pressed="false" data-n="দেশভাগ" data-y="১৯৪৭"></button></div>
+      </div>
       <div class="hero-content" id="hero-content">
         <p class="eyebrow">এক ইন্টারঅ্যাক্টিভ স্টাডি-এডিশন</p>
         <h1 class="hero-title" id="hero-title">
@@ -1281,7 +1309,7 @@
     <footer class="site-footer" id="footer" data-tone="ink">
       <div>
         <p class="footer-title" id="footer-title"></p>
-        <p id="footer-meta"></p>
+        <p>Prepared by <a href="https://rifat440.github.io/portfolio/" target="_blank" rel="noopener">Rifat</a> · Revision data stays in this browser · No accounts, no tracking</p>
       </div>
       <a href="#top">↑ শুরুতে ফিরুন</a>
     </footer>
@@ -1430,7 +1458,6 @@
       ).join('');
 
       $('#footer-title').textContent = title;
-      $('#footer-meta').textContent = `উৎস: bangla-history.json · ${toBn(TL.length)} টি পর্ব · ${toBn(QB.length)} টি প্রশ্ন ও ফ্ল্যাশকার্ড · ${toBn(DATA.otherInfo.length)} টি তথ্য-সংকলন। এই পাতা পুরোপুরি অফলাইনে কাজ করে।`;
     }
 
     let ticking = false;
@@ -2168,6 +2195,22 @@
     init();
   })();
   </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6f0839acda49de5',t:'MTc5ODEyNDgyOQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6f0839acda49de5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+
+<script>
+  (function () {
+    var box = document.getElementById('era-show'); if (!box) return;
+    var g = box.querySelectorAll('.era-g'), d = box.querySelectorAll('.era-dots button'), i = 0, timer;
+    function show(n) {
+      i = n;
+      g.forEach(function (e, k) { e.classList.toggle('on', k === n); });
+      d.forEach(function (e, k) { e.setAttribute('aria-pressed', k === n); });
+      document.getElementById('era-n').textContent = d[n].dataset.n;
+      document.getElementById('era-y').textContent = d[n].dataset.y;
+    }
+    d.forEach(function (e, k) { e.addEventListener('click', function () { clearInterval(timer); show(k); }); });
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
+      timer = setInterval(function () { show((i + 1) % g.length); }, 3600);
+  })();
+  </script>
 </body>
 </html>
